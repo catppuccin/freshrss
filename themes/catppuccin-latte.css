@@ -610,7 +610,7 @@ li.item.active {
 }
 
 .flux:not(.current) .flux_header:hover,
-.flux:not(.current) .flux_header:hover .item.title {
+.flux:not(.current) .flux_header:hover .item .title {
   background-color: var(--hover);
   transition: false;
 }
